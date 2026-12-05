@@ -4,7 +4,7 @@ typing header, status/contact, robot pipeline, contribution graph, project
 listing. Pure stdlib; reads data/contributions.json (run
 fetch_contributions.py first). All animation is CSS keyframes; everything is
 visible by default so paused renderers show the finished frame. Palette
-mirrors seanlindsay.xyz."""
+mirrors seanlindsay.dev."""
 
 import datetime
 import html
@@ -151,7 +151,7 @@ def build():
     body.append(ln)
     body.append(fade_group(
         f'<text x="{X0}" y="196" font-size="13" fill="{INK}">open to <tspan fill="{BRIGHT}">agent-infrastructure / developer-tools</tspan> work</text>'
-        f'<text x="{X0}" y="216" font-size="13" fill="{MUTED}">mail seanlindsay2008@gmail.com · web seanlindsay.xyz</text>', t + 0.1))
+        f'<text x="{X0}" y="216" font-size="13" fill="{MUTED}">mail seanlindsay2008@gmail.com · web seanlindsay.dev</text>', t + 0.1))
     t += 0.3
 
     # ── $ nightcrew run (robots) ──────────────────────────────
