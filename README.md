@@ -1,7 +1,8 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="800" alt="Sean Lindsay: 2,749 contributions in the past year; languages: Shell, TypeScript, HTML, Python; shipped: 1 App Store app · 5 Claude Code plugins">
+</picture>
 
-<img src="assets/profile.svg" alt="Sean Lindsay — terminal profile: open to agent-infrastructure and developer-tools work; robot pipeline (spec, plan, build, verify, PR); live contribution graph; projects" width="830"/>
+I'm a first-year computer science student at Penn (SEAS) building tools for AI coding agents, and I'm looking for a summer 2027 internship.
 
-[**alloyd**](https://github.com/SeanL128/alloyd) · [**nightcrew**](https://github.com/SeanL128/nightcrew) · [**deslop**](https://github.com/SeanL128/deslop) · [**shush**](https://github.com/SeanL128/shush) · [seanlindsay.dev](https://seanlindsay.dev) · [email](mailto:seanlindsay2008@gmail.com)
-
-</div>
+[seanlindsay.dev](https://seanlindsay.dev) · [resume](https://seanlindsay.dev/resume.pdf) · [email](mailto:sean@seanlindsay.dev)
